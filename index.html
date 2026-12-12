@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marathi Sex Stories | Marathi Adult Fiction</title>
+<meta name="description" content="Read Marathi adult romance, relationship and fictional stories.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#100d10;color:#f5eeee;font-family:Arial,sans-serif}
+header{text-align:center;background:#1b1117;padding:25px 12px;border-bottom:1px solid #704052}
+.logo{font-size:30px;color:#e8b5c2;font-weight:bold;letter-spacing:2px}
+header p{color:#bda8af;margin-top:8px;font-size:13px}
+nav{display:flex;justify-content:center;gap:25px;padding:17px;background:#21151c}
+nav a{color:#e8c6d0;text-decoration:none}
+.hero{text-align:center;padding:40px 15px;background:linear-gradient(120deg,#29131e,#100d10)}
+.hero h1{color:#f0bdcc;font-size:28px;margin-bottom:12px}
+.hero p{color:#c8aeb8;line-height:1.7}
+.container{max-width:1100px;margin:30px auto;padding:0 15px}
+.section-title{color:#efbdcc;border-left:4px solid #ad536f;padding-left:12px;margin-bottom:22px;font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.story-card{background:#21171d;border:1px solid #402631;border-radius:12px;overflow:hidden}
+.story-card img{width:100%;height:200px;object-fit:cover}
+.card-content{padding:18px}
+.category{color:#e69ab3;font-size:12px}
+.card-content h2{margin:12px 0;color:#fff0f4;font-size:21px}
+.card-content p{color:#c6b5bb;line-height:1.6;font-size:14px}
+button{cursor:pointer;border:0;border-radius:6px;padding:12px 18px;color:white;background:#8d3555}
+button:hover{background:#bd557a}
+.read-btn{margin-top:15px}
+.search{width:100%;max-width:500px;padding:14px;margin-top:20px;border:1px solid #704052;border-radius:8px;background:#21171d;color:white;font-size:15px}
+.admin-panel{background:#21171d;border:1px solid #704052;padding:22px;border-radius:12px;margin-bottom:35px}
+.admin-panel h2{color:#efbdcc;margin-bottom:8px}
+.admin-panel p{color:#c6b5bb;font-size:13px;margin-bottom:18px;line-height:1.6}
+.field{margin-bottom:15px}
+.field label{display:block;color:#e8c6d0;margin-bottom:8px;font-size:14px}
+.field input,.field textarea,.field select{width:100%;padding:13px;border:1px solid #704052;border-radius:7px;background:#140f13;color:white;font-size:15px}
+.field textarea{height:260px;resize:vertical;line-height:1.7}
+.publish-btn{width:100%;font-size:16px;font-weight:bold;background:#a33e66;padding:15px}
+.message{margin-top:12px;color:#a9e6b5;font-size:14px}
+.reader{display:none;max-width:850px;margin:30px auto;padding:22px;background:#1c1419;border:1px solid #56303e;border-radius:12px}
+.reader h1{color:#efb5c8;margin:18px 0;font-size:28px}
+.reader p{font-size:18px;line-height:2;color:#e3d1d8;margin:18px 0;white-space:pre-wrap}
+.reader img{width:100%;max-height:380px;object-fit:cover;border-radius:10px;margin-top:18px}
+.back{margin-bottom:15px}
+.empty{color:#c6b5bb;padding:20px}
+footer{text-align:center;padding:30px;background:#1b1117;color:#9f8992;margin-top:50px}
+
+@media(max-width:600px){
+.logo{font-size:24px}
+.hero h1{font-size:23px}
+.reader{margin:15px;padding:17px}
+.reader p{font-size:17px}
+.admin-panel{padding:16px}
+}
+
+.ad-wrap{max-width:1100px;margin:24px auto;padding:0 15px}
+.ad-slot{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:10px;
+width:100%;
+min-height:90px;
+padding:14px 10px;
+overflow:hidden;
+text-align:center;
+background:#171116;
+border:1px solid #38232d;
+border-radius:10px;
+}
+.ad-label{
+display:block;
+color:#9f8992;
+font-size:10px;
+font-weight:700;
+letter-spacing:1.5px;
+text-transform:uppercase;
+}
+.ad-slot iframe{max-width:100%}
+.ad-vertical{max-width:190px;min-height:620px;margin:26px auto}
+.ad-sponsored-link{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:min(100%,420px);
+min-height:48px;
+padding:13px 18px;
+color:#f2c6d4;
+background:#291923;
+border:1px solid #704052;
+border-radius:8px;
+text-decoration:none;
+font-weight:700;
+}
+.ad-sponsored-link:hover{background:#3a2030}
+@media(max-width:600px){
+.ad-wrap{margin:16px auto;padding:0 10px}
+.ad-slot{padding:12px 5px}
+.ad-vertical{min-height:0}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Marathi Sex Stories</div>
+<p>मराठी कथा • प्रेम • रोमान्स • काल्पनिक कथा</p>
+</header>
+
+<nav>
+<a href="#" onclick="showHome();return false">Home</a>
+<a href="#stories" onclick="showHome()">All Stories</a>
+<a href="#about">About</a>
+</nav>
+
+<section class="hero">
+<h1>कथांचं एक नवं जग</h1>
+<p>तुमच्या आवडत्या मराठी कथा वाचा.</p>
+<input class="search" id="search" placeholder="कथा शोधा..." oninput="filterStories()">
+</section>
+
+<!-- AD 1 -->
+<div class="ad-wrap">
+<div class="ad-slot" aria-label="Advertisement">
+<span class="ad-label">Advertisement</span>
+<div id="container-ad941f0969e38fcde433e275fb2f62c5"></div>
+</div>
+</div>
+
+<main class="container" id="home">
+
+<section class="admin-panel">
+<h2>＋ Add New Story</h2>
+<p>इथे फक्त कथा Paste करा. कोणताही HTML किंवा JavaScript कोड लिहिण्याची गरज नाही.</p>
+
+<div class="field">
+<label>कथेचे नाव / Story Title</label>
+<input id="storyTitle" placeholder="उदा. माझी नवीन मराठी कथा">
+</div>
+
+<div class="field">
+<label>Category</label>
+<select id="storyCategory">
+<option>Romantic Fiction</option>
+<option>Adult Romance</option>
+<option>Suspense Fiction</option>
+<option>Love Story</option>
+<option>Social Drama</option>
+<option>Horror Story</option>
+<option>Marathi Story</option>
+</select>
+</div>
+
+<div class="field">
+<label>Story Image URL (Optional)</label>
+<input id="storyImage" placeholder="https://example.com/image.jpg">
+</div>
+
+<div class="field">
+<label>पूर्ण कहानी यहाँ Paste करें</label>
+<textarea id="storyText" placeholder="अपनी पूरी कहानी यहाँ Paste करें..."></textarea>
+</div>
+
+<button class="publish-btn" onclick="addStory()">＋ PUBLISH STORY</button>
+<div class="message" id="message"></div>
+</section>
+
+<h2 class="section-title" id="stories">सर्व नवीन कथा</h2>
+<div class="grid" id="storyGrid"></div>
+
+<!-- AD 2: 160x600 -->
+<div class="ad-slot ad-vertical" aria-label="Advertisement">
+<span class="ad-label">Advertisement</span>
+<script>
+atOptions = {
+'key':'5dd6c1d247b92ed54d7a585e5b47c830',
+'format':'iframe',
+'height':600,
+'width':160,
+'params':{}
+};
+</script>
+<script data-cfasync="false" src="https://brijmohan.org/22/5dd6c1d247b92ed54d7a585e5b47c830"></script>
+</div>
+
+</main>
+
+<section class="reader" id="reader">
+<button class="back" onclick="showHome()">← मागे जा</button>
+<div id="storyContent"></div>
+</section>
+
+<!-- AD 3: Sponsored Link -->
+<div class="ad-wrap">
+<div class="ad-slot" aria-label="Sponsored link">
+<span class="ad-label">Sponsored</span>
+<a class="ad-sponsored-link"
+href="https://asiaso.org/4/acb6afe6c53e6cd2e890a932f33d0b03"
+target="_blank" rel="sponsored nofollow noopener">
+Visit Sponsored Offer →
+</a>
+</div>
+</div>
+
+<footer id="about">
+<h3>Marathi Sex Stories</h3>
+<p>Marathi Adult Romance & Fiction</p>
+<p style="margin-top:10px">© 2026 Marathi Sex Stories</p>
+</footer>
+
+<script>
+const defaultStories = [
+{
+id:1,
+title:"पावसाळी संध्याकाळ",
+category:"Romantic Fiction",
+image:"assets/story-01.jpg",
+description:"एका अनोळखी भेटीतून सुरू झालेली एक सुंदर प्रेमकथा.",
+content:"शहरात संध्याकाळपासून पाऊस सुरू झाला होता.\n\nअनिकेत ऑफिसमधून बाहेर पडला तेव्हा त्याला बसस्टॉपवर मृणाल दिसली.\n\nकाही भेटी आयुष्य बदलण्यासाठी पुरेशा असतात."
+},
+{
+id:2,
+title:"बंद दरवाज्यामागचं रहस्य",
+category:"Suspense Fiction",
+image:"assets/story-02.jpg",
+description:"एका जुन्या बंगल्यात लपलेलं रहस्य.",
+content:"गावाच्या शेवटच्या टोकाला एक जुना बंगला होता.\n\nएका रात्री आर्याला वरच्या मजल्यावरून आवाज ऐकू आला.\n\nत्या बंगल्याचं रहस्य तिच्या भूतकाळाशी जोडलेलं होतं."
+},
+{
+id:3,
+title:"ती अनोळखी कॉफी डेट",
+category:"Adult Romance",
+image:"assets/story-03.jpg",
+description:"दोन स्वतंत्र विचारांच्या प्रौढ व्यक्तींची अनपेक्षित जवळीक.",
+content:"रिया आणि समीरची एका मित्राच्या पार्टीमध्ये पहिली भेट झाली.\n\nकाही दिवसांनी समीरने तिला कॉफीसाठी भेटण्याचं आमंत्रण दिलं.\n\nकधी कधी एक कप कॉफीही नवीन नात्याची सुरुवात ठरते."
+},
+{
+id:4,
+title:"फुटपाथवर भेटलेली तरुणी",
+category:"Social Drama",
+image:"assets/story-04.jpg",
+description:"एका तरुणीच्या संघर्षाची आणि नव्या सुरुवातीची कथा.",
+content:"मित्रांनो, माझं नाव नीरज आहे. मी सोनीपतचा रहिवासी असून एका खासगी कंपनीत नोकरी करतो.\n\nएके दिवशी कामावरून घरी येताना मला रस्त्याच्या कडेला एक तरुणी मदतीची अपेक्षा करताना दिसली.\n\nतिच्या आयुष्यात अनेक अडचणी आल्या होत्या. मी तिला सुरक्षित मदत मिळवून दिली.\n\nखरी मदत माणसाला स्वतःच्या पायावर उभं राहण्यासाठी आधार देते."
+}
+];
+
+let stories;
+try{
+const saved=localStorage.getItem("rahasyaStories");
+stories=saved?JSON.parse(saved):defaultStories;
+if(!Array.isArray(stories))stories=defaultStories;
+}catch(e){stories=defaultStories;}
+
+function saveStories(){
+localStorage.setItem("rahasyaStories",JSON.stringify(stories));
+}
+
+function escapeHTML(text){
+return String(text).replace(/[&<>"']/g,function(char){
+return {
+"&":"&amp;",
+"<":"&lt;",
+">":"&gt;",
+'"':"&quot;",
+"'":"&#39;"
+}[char];
+});
+}
+
+function displayStories(list){
+const grid=document.getElementById("storyGrid");
+grid.innerHTML="";
+if(!list.length){
+grid.innerHTML='<p class="empty">कोणतीही कथा सापडली नाही.</p>';
+return;
+}
+list.forEach(story=>{
+const card=document.createElement("article");
+card.className="story-card";
+const imageHTML=story.image
+?`<img src="${escapeHTML(story.image)}" alt="${escapeHTML(story.title)}" onerror="this.style.display='none'">`
+:"";
+card.innerHTML=`
+${imageHTML}
+<div class="card-content">
+<span class="category">${escapeHTML(story.category)}</span>
+<h2>${escapeHTML(story.title)}</h2>
+<p>${escapeHTML(story.description||"मराठी कथा वाचा.")}</p>
+<button class="read-btn" onclick="openStory(${Number(story.id)})">कथा वाचा →</button>
+</div>`;
+grid.appendChild(card);
+});
+}
+
+function addStory(){
+const title=document.getElementById("storyTitle").value.trim();
+const category=document.getElementById("storyCategory").value;
+const image=document.getElementById("storyImage").value.trim();
+const text=document.getElementById("storyText").value.trim();
+const message=document.getElementById("message");
+
+if(!title||!text){
+message.style.color="#ff9999";
+message.textContent="कथेचे नाव आणि पूर्ण कथा भरा.";
+return;
+}
+
+const newStory={
+id:Date.now(),
+title:title,
+category:category,
+image:image,
+description:text.substring(0,120).replace(/\s+/g," ")+"...",
+content:text
+};
+
+stories.unshift(newStory);
+try{saveStories();}
+catch(e){
+stories.shift();
+message.style.color="#ff9999";
+message.textContent="Storage भरले आहे.";
+return;
+}
+
+displayStories(stories);
+document.getElementById("storyTitle").value="";
+document.getElementById("storyImage").value="";
+document.getElementById("storyText").value="";
+message.style.color="#a9e6b5";
+message.textContent="✓ तुमची कथा यशस्वीरित्या जोडली गेली!";
+window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function openStory(id){
+const story=stories.find(s=>s.id===id);
+if(!story)return;
+document.getElementById("home").style.display="none";
+document.getElementById("reader").style.display="block";
+
+const paragraphs=String(story.content)
+.split(/\n\s*\n/)
+.map(p=>p.trim())
+.filter(Boolean)
+.map(p=>"<p>"+escapeHTML(p).replace(/\n/g,"<br>")+"</p>")
+.join("");
+
+const imageHTML=story.image
+?`<img src="${escapeHTML(story.image)}" alt="${escapeHTML(story.title)}" onerror="this.style.display='none'">`
+:"";
+
+document.getElementById("storyContent").innerHTML=`
+${imageHTML}
+<span class="category">${escapeHTML(story.category)}</span>
+<h1>${escapeHTML(story.title)}</h1>
+${paragraphs}`;
+window.scrollTo(0,0);
+}
+
+function showHome(){
+document.getElementById("reader").style.display="none";
+document.getElementById("home").style.display="block";
+window.scrollTo(0,0);
+}
+
+function filterStories(){
+const value=document.getElementById("search").value.toLowerCase();
+const filtered=stories.filter(story=>
+story.title.toLowerCase().includes(value)||
+story.category.toLowerCase().includes(value)||
+story.description.toLowerCase().includes(value)
+);
+displayStories(filtered);
+}
+
+displayStories(stories);
+</script>
+
+<!-- AD NETWORK SCRIPTS -->
+<script data-cfasync="false" src="https://ahuramazda.org/1/3b088348b9d7de9d570ca1694aee3136"></script>
+
+<script async fetchpriority="high" data-cfasync="false" src="https://brijmohan.org/21/ad941f0969e38fcde433e275fb2f62c5"></script>
+
+<script data-cfasync="false" src="https://brijmohan.org/14/9c1544038af7778826d0cb279ae3cf2d"></script>
+
+</body>
+</html>
